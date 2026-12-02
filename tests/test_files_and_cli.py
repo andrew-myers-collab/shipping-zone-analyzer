@@ -121,8 +121,9 @@ class SampleTests(unittest.TestCase):
                 self.assertEqual((Path(a) / name).read_bytes(), (Path(b) / name).read_bytes())
             lines = (Path(a) / "shipments.csv").read_text().splitlines()
             self.assertEqual(len(lines) - 1, 600)
+            # Compare with normalized line ends (a checkout may use CRLF).
             self.assertEqual((Path(a) / "shipments.csv").read_bytes(),
-                             (S / "shipments.csv").read_bytes())
+                             (S / "shipments.csv").read_bytes().replace(b"\r\n", b"\n"))
 
 
 class CliTests(unittest.TestCase):
