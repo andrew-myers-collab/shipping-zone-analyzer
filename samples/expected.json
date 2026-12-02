@@ -1,0 +1,45 @@
+{
+  "findings": 37,
+  "rules": {
+    "ZONE001": {
+      "count": 4,
+      "impact_usd": "0.00"
+    },
+    "WT001": {
+      "count": 3,
+      "impact_usd": "0.00"
+    },
+    "WT002": {
+      "count": 3,
+      "impact_usd": "0.00"
+    },
+    "SUR001": {
+      "count": 5,
+      "impact_usd": "22.50"
+    },
+    "SUR002": {
+      "count": 5,
+      "impact_usd": "-22.50"
+    },
+    "SUR003": {
+      "count": 3,
+      "impact_usd": "4.50"
+    },
+    "SUR004": {
+      "count": 2,
+      "impact_usd": "1.50"
+    },
+    "DUP001": {
+      "count": 2,
+      "impact_usd": "102.03"
+    },
+    "SVC001": {
+      "count": 6,
+      "impact_usd": "0.00"
+    },
+    "SVC002": {
+      "count": 4,
+      "impact_usd": "0.00"
+    }
+  }
+}

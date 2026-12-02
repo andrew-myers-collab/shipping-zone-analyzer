@@ -1,0 +1,37 @@
+{
+  "bands_miles": [
+    150,
+    300,
+    600,
+    1000,
+    1400,
+    1800,
+    2400
+  ],
+  "first_zone": 2,
+  "dim_divisor": 139,
+  "fuel_pct": 0.12,
+  "residential_usd": 4.5,
+  "das_usd": 3.25,
+  "addl_handling_usd": 18.0,
+  "addl_weight_lb": 50,
+  "addl_longest_in": 48,
+  "das_dest": [
+    "D05",
+    "D08"
+  ],
+  "ground_days": {
+    "2": 1,
+    "3": 2,
+    "4": 3,
+    "5": 4,
+    "6": 5,
+    "7": 5,
+    "8": 6,
+    "9": 7
+  },
+  "service_days": {
+    "EXPRESS2": 2,
+    "OVERNIGHT": 1
+  }
+}
