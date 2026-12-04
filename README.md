@@ -128,3 +128,7 @@ zone  shipments  share_pct  avg_billed_lb  avg_total_usd  usd_per_billed_lb  zon
 - One rules file per run. Rates do not change by date or service.
 
 All data is synthetic.
+
+## License
+
+MIT. See [LICENSE](LICENSE).
